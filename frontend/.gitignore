@@ -5,6 +5,11 @@
 /.pnp
 .pnp.js
 
+node_modules/
+.env
+backend/.env
+frontend/.env
+
 # testing
 /coverage
 

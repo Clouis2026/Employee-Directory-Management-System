@@ -90,3 +90,9 @@ Employee-Directory-Management-System
 │
 ├── .gitignore
 └── README.md
+
+## Project Demo Video
+
+Watch the demonstration of the Employee Directory Management System:
+
+https://youtu.be/CrXwEA8yjB4
